@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0
 
       - name: Load Import Folder
-        uses: actions/cache/restore@v3
+        uses: actions/cache/restore@v6
         with:
           path: src/.import
           enableCrossOsArchive: true
@@ -46,7 +46,7 @@ jobs:
       
       - name: Get Export Templates from Cache
         id: export-templates-cache
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: ../Godot_v${{env.GODOT_VERSION}}-stable_export_templates.tpz
           key: Godot_v${{env.GODOT_VERSION}}-stable_export_templates.tpz
@@ -89,7 +89,7 @@ jobs:
           path: build/linux-windows
       
       - name: Store Import Folder
-        uses: actions/cache/save@v3
+        uses: actions/cache/save@v6
         with:
           path: src/.import
           enableCrossOsArchive: true
@@ -106,7 +106,7 @@ jobs:
           fetch-depth: 0
 
       - name: Load Import Folder
-        uses: actions/cache/restore@v3
+        uses: actions/cache/restore@v6
         with:
           path: src/.import
           enableCrossOsArchive: true
@@ -160,7 +160,7 @@ jobs:
           path: build/linux-debug
       
       - name: Store Import Folder
-        uses: actions/cache/save@v3
+        uses: actions/cache/save@v6
         with:
           path: src/.import
           enableCrossOsArchive: true
@@ -198,7 +198,7 @@ jobs:
       
       - name: Get Export Templates from Cache
         id: export-templates-cache
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: ../Godot_v${{env.GODOT_VERSION}}-stable_export_templates.tpz
           key: Godot_v${{env.GODOT_VERSION}}-stable_export_templates.tpz
