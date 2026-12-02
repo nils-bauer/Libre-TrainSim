@@ -72,7 +72,7 @@ jobs:
         run: ../Godot_v${{env.GODOT_VERSION}}-stable_win64.exe src/project.godot -v --export "Windows Desktop" ../build/windows/${EXPORT_NAME}.exe
       
       - name: Upload Windows Release
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: windows
           path: build/windows
@@ -83,7 +83,7 @@ jobs:
         run: Start-Process ../Godot_v${{env.GODOT_VERSION}}-stable_win64.exe -ArgumentList 'src/project.godot -v --export-debug "Windows Desktop" ../build/windows-debug/${EXPORT_NAME}_debug.exe' -Wait -NoNewWindow -PassThru
       
       - name: Upload Windows Debug
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: windows-debug
           path: build/linux-windows
@@ -145,7 +145,7 @@ jobs:
         run: ../Godot_v${{env.GODOT_VERSION}}-stable_linux_headless.64 src/project.godot -v --export "Linux64" ../build/linux/${EXPORT_NAME}.x86_64
       
       - name: Upload Linux Release
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: linux
           path: build/linux
@@ -154,7 +154,7 @@ jobs:
         run: ../Godot_v${{env.GODOT_VERSION}}-stable_linux_headless.64 src/project.godot -v --export-debug "Linux64" ../build/linux-debug/${EXPORT_NAME}_debug.x86_64
       
       - name: Upload Linux Debug
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: linux-debug
           path: build/linux-debug
@@ -224,7 +224,7 @@ jobs:
         run: ../Godot.app/Contents/MacOS/Godot src/project.godot -v --export "Mac OSX" ../build/mac/$EXPORT_NAME.zip
       
       - name: Upload MacOS Release
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: mac
           path: build/mac
@@ -233,7 +233,7 @@ jobs:
         run: ../Godot.app/Contents/MacOS/Godot src/project.godot -v --export-debug "Mac OSX" ../build/mac-debug/${EXPORT_NAME}_debug.zip
       
       - name: Upload MacOS Debug
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: mac-debug
           path: build/mac-debug
@@ -242,7 +242,7 @@ jobs:
         run: ../Godot.app/Contents/MacOS/Godot src/project.godot -v --export "Windows Desktop" ../build/windows/$EXPORT_NAME.exe
       
       - name: Upload Windows Release
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: windows
           path: build/windows
@@ -251,7 +251,7 @@ jobs:
         run: ../Godot.app/Contents/MacOS/Godot src/project.godot -v --export-debug "Windows Desktop" ../build/windows-debug/${EXPORT_NAME}_debug.exe
       
       - name: Upload Windows Debug
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: windows-debug
           path: build/windows-debug
